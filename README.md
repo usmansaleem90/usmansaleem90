@@ -98,7 +98,7 @@ const usman: Developer = {
 </td>
 <td>
 
-### 🏢 Senior Software Engineer — MindBridge Technologies
+### 🏢 Senior Software Engineer — ScriptOne Technologies
 **2022 – Present · Lahore, Pakistan**
 
 - 🧑‍💼 **Team Lead** on a full-scale POS & Restaurant Management System — live table management, order flows, kitchen display, billing, inventory, and analytics dashboards
@@ -116,8 +116,8 @@ const usman: Developer = {
 </td>
 <td>
 
-### 🏢 Full Stack Developer — BrainX Technologies
-**2021 – 2022 · Lahore, Pakistan**
+### 🏢 Full Stack Developer — Hawklogix Pakistan
+**2025 – Present · Lahore, Pakistan**
 
 - 🚀 Delivered **MERN-stack SaaS products** from design to production
 - 🔌 Designed and documented **REST APIs** consumed by web and mobile clients
@@ -209,10 +209,10 @@ const usman: Developer = {
 
 ```
 ╔══════════════════════════════════════════════════════════════════════════╗
-║                      EDUCATION & CREDENTIALS                            ║
+║                      EDUCATION & CREDENTIALS                             ║
 ╠══════════════════════════════════════════════════════════════════════════╣
-║  🎓  BS Computer Science                                                ║
-║      University of Lahore — 2018 to 2022                                ║
+║  🎓  BS Computer Science                                                 ║
+║      Virtual University  — 2022 to 2026                                   ║
 ╠══════════════════════════════════════════════════════════════════════════╣
 ║  🏅  Meta Full Stack Developer Professional Certificate   (Coursera)    ║
 ║  🏅  Google IT Support Professional Certificate           (Coursera)    ║
