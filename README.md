@@ -269,10 +269,16 @@ const usman: Developer = {
 ## ☕ Beyond Code
 
 ```
-🎸  Guitar when the build is green
+🎸  Sing when the build is green
+📚 Getting lost in novels and new ideas
+🏋️ Becoming stronger every day
+🚶 Long walks, deep thoughts
+📚 Collecting fictional heartbreaks
+📚 Emotionally attached to fictional characters
+🏋️ Training the body, learning every day
 📚  Reading about systems, cities, and people who built things that lasted
 🏔️  Planning a one-way ticket to Edinburgh
-⚽  Football — always
+💻 Building software, one commit at a time
 🌙  Best commits happen after midnight (don't tell my team)
 ```
 
